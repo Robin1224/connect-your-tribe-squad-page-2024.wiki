@@ -39,7 +39,7 @@ Voor als de foto slecht leesbaar is, is hier nog de stappen in tekst:
 **Remy:**
 - Tops:
   - Goed geschetst, nette designs
-  - Nam duidelijk en zelfstandig een taak op je, fijn 
+  - Nam duidelijk en zelfstandig een taak op je, duidelijk wat wij van je konden verwachten
 
 - Tips:
   - Jammer dat je jouw onderdeel niet af kon krijgen

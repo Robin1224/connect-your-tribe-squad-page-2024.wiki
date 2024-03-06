@@ -44,3 +44,7 @@ Voor als de foto slecht leesbaar is, is hier nog de stappen in tekst:
 - Tips:
   - Jammer dat je jouw onderdeel niet af kon krijgen
   - Kan eerder vragen om hulp. Liep lang tegen dingen aan die we als team waarschijnlijk samen wel op konden lossen.
+
+### Verwerking
+
+Uit deze feedback blijkt vooral dat ik mij in de komende sprints het beste kan focussen op goede communicatie, en dat ik ervoor moet zorgen dat ik zo min mogelijk (hopelijk geen) onderdelen mis. Ik wil mij er dus op focussen dat ik zo veel mogelijk mijn teamleden met het werk kan bijhouden, en dat ik hen daardoor ook kan helpen waar nodig. Als ik echter iets wel alsnog ga missen, is het belangrijk dat ik dit tijdig aan mijn teamleden doorgeef, zodat zij zich daar ook op kunnen voorbereiden.
